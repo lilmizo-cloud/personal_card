@@ -1,0 +1,18 @@
+body{
+    margin: 20px;
+}
+.container{
+    width: 400px;
+    margin: 0 auto;
+    font-family: Verdana, Geneva, Tahoma, sans-serif;
+    padding: 20px;
+    display: flex;
+    justify-content: space-around;
+    text-align: center;
+    color: #03045E;
+    background-color: #48CAE4;
+    border-bottom: 5px solid #023E8A;
+}
+.pic{
+    width: 150px;
+}
